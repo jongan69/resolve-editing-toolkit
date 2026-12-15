@@ -1,0 +1,47 @@
+[
+  {
+    "path": "Edit/Titles/RoadRunners v2/RR Context.setting",
+    "name": "RR Context",
+    "type": "Title"
+  },
+  {
+    "path": "Edit/Titles/RoadRunners v2/RR Caption.setting",
+    "name": "RR Caption",
+    "type": "Title"
+  },
+  {
+    "path": "Edit/Titles/RoadRunners v2/RR Scoreboard.setting",
+    "name": "RR Scoreboard",
+    "type": "Title"
+  },
+  {
+    "path": "Edit/Titles/RoadRunners v2/RR Name Reveal.setting",
+    "name": "RR Name Reveal",
+    "type": "Title"
+  },
+  {
+    "path": "Edit/Effects/RoadRunners v2/RR Impact.setting",
+    "name": "RR Impact",
+    "type": "Effect"
+  },
+  {
+    "path": "Edit/Effects/RoadRunners v2/RR Gentle Push.setting",
+    "name": "RR Gentle Push",
+    "type": "Effect"
+  },
+  {
+    "path": "Edit/Effects/RoadRunners v2/RR Freeze Frame.setting",
+    "name": "RR Freeze Frame",
+    "type": "Effect"
+  },
+  {
+    "path": "Edit/Effects/RoadRunners v2/RR Inverse Lyrics.setting",
+    "name": "RR Inverse Lyrics",
+    "type": "Effect"
+  },
+  {
+    "path": "Edit/Effects/RoadRunners v2/RR Character Card.setting",
+    "name": "RR Character Card",
+    "type": "Effect"
+  }
+]

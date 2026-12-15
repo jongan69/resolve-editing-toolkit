@@ -1,0 +1,67 @@
+{
+    Tools = ordered() {
+        RRWordReveal = GroupOperator {
+            CustomData = {
+                HighlightStyle = {
+                    { Time = 0, ElementOpacity = 1 },
+                    { Time = 1, ElementOpacity = 1 },
+                },
+            },
+            Inputs = ordered() {
+                StyledText = InstanceInput { SourceOp = "Template", Source = "StyledText", Page = "Controls" },
+                Words = InstanceInput { SourceOp = "Template", Source = "Words", Page = "Controls" },
+                WriteOn = InstanceInput { SourceOp = "Template", Source = "WriteOn", Default = 1, Page = "Controls" },
+                Position = InstanceInput { SourceOp = "Template", Source = "Center", Name = "Position", DefaultX = 0.5, DefaultY = 0.184, Page = "Controls" },
+                Font = InstanceInput { SourceOp = "Template", Source = "Font", ControlGroup = 1, Page = "Controls" },
+                Weight = InstanceInput { SourceOp = "Template", Source = "Style", ControlGroup = 1, Page = "Controls" },
+                Size = InstanceInput { SourceOp = "Template", Source = "Size", Default = 0.052, Page = "Controls" },
+                FillRed = InstanceInput { SourceOp = "Template", Source = "Red1Clone", Name = "Text Color", ControlGroup = 2, Default = 1, Page = "Controls" },
+                FillGreen = InstanceInput { SourceOp = "Template", Source = "Green1Clone", ControlGroup = 2, Default = 0.956, Page = "Controls" },
+                FillBlue = InstanceInput { SourceOp = "Template", Source = "Blue1Clone", ControlGroup = 2, Default = 0.854, Page = "Controls" },
+                FillAlpha = InstanceInput { SourceOp = "Template", Source = "Alpha1Clone", ControlGroup = 2, Default = 1, Page = "Controls" },
+                Tracking = InstanceInput { SourceOp = "Template", Source = "CharacterSpacingClone", Name = "Tracking", Default = 1, Page = "Controls" },
+            },
+            Outputs = {
+                MainOutput1 = InstanceOutput { SourceOp = "Template", Source = "Output" },
+            },
+            ViewInfo = GroupInfo { Pos = { 0, 0 } },
+            Tools = ordered() {
+                Template = TextPlus {
+                    Inputs = {
+                        UseFrameFormatSettings = Input { Value = 1 },
+                        Center = Input { Value = { 0.5, 0.184 } },
+                        Font = Input { Value = "Arial" },
+                        Style = Input { Value = "Bold" },
+                        Size = Input { Value = 0.052 },
+                        Red1 = Input { Value = 1 },
+                        Green1 = Input { Value = 0.956 },
+                        Blue1 = Input { Value = 0.854 },
+                        VerticalJustificationNew = Input { Value = 3 },
+                        HorizontalJustificationNew = Input { Value = 3 },
+                    },
+                    ViewInfo = OperatorInfo { Pos = { 0, 0 } },
+                    UserControls = ordered() {
+                        StyledText = {
+                            LINKS_Name = "Subtitle", LINKID_DataType = "StyledText",
+                            INPID_InputControl = "TextEditControl", TEC_Lines = 3,
+                            TEC_Wrap = true, TEC_ReadOnly = true, ICS_ControlPage = "Controls",
+                        },
+                        Words = {
+                            LINKS_Name = "Words per line", LINKID_DataType = "Number",
+                            INP_MinAllowed = 1, INP_MinScale = 1, INP_MaxScale = 16,
+                            INP_Default = 20, INP_Integer = true, INP_External = false,
+                            ICS_ControlPage = "Controls",
+                        },
+                        WriteOn = {
+                            LINKS_Name = "Reveal Words", LINKID_DataType = "Number",
+                            INPID_InputControl = "CheckboxControl", INP_Default = 1,
+                            INP_Integer = true, INP_External = false, ICS_ControlPage = "Controls",
+                            INPS_ExecuteOnChange = "tool:UpdateWordAnimation()",
+                        },
+                    },
+                },
+            },
+        },
+    },
+    ActiveTool = "RRWordReveal",
+}

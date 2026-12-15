@@ -1,6 +1,7 @@
 """Build editable, media-path-free Resolve caption effects on a fresh video clip."""
 import argparse, importlib, json, math, os, re, sys
 from pathlib import Path
+from rr_live_words import live_expression
 
 def plan(text, frames):
     if not isinstance(text,str) or not text.strip() or len(text)>150: raise ValueError("Use one visible line or short phrase (max 150 characters).")
@@ -20,7 +21,7 @@ def composition_frames(frames, timeline_span, comp_span):
     return local
 
 def apply(item, text, frames, style="inverse", size=.06, x=.5, y=.72, font="Arial", weight="Bold"):
-    expr=plan(text,frames)
+    plan(text,frames)
     if style not in ('inverse','clean') or not all(math.isfinite(n) and lo<=n<=hi for n,lo,hi in ((size,.025,.14),(x,.1,.9),(y,.1,.9))): raise ValueError("Invalid caption style, size or safe-area position.")
     if item.GetFusionCompCount(): raise ValueError("Clip already has Fusion work. Use a fresh duplicate or preserve its graph manually.")
     if frames[-1]>=item.GetDuration()-1: raise ValueError("Last word must appear within clip with room to hold.")
@@ -37,7 +38,7 @@ def apply(item, text, frames, style="inverse", size=.06, x=.5, y=.72, font="Aria
     for k,v in dict(StyledText=text,Font=font,Style=weight,Size=size,Center={1:x,2:y},UseFrameFormatSettings=1).items(): t.SetInput(k,v)
     offset_frames=[start+f for f in local]
     end=next(i for i in t.GetInputList().values() if i.GetAttrs()['INPS_ID']=='End')
-    end.SetExpression(plan(text,offset_frames) if min(offset_frames)>=0 else shift_expression(plan(text,local),start))
+    end.SetExpression(live_expression(offset_frames))
     assert float(t.GetInput('End',offset_frames[0]-1))==0 and float(t.GetInput('End',offset_frames[-1]))==1
     if style=='inverse':
         effect=c.AddTool('Custom',2,1)
