@@ -1,5 +1,8 @@
 # Roadmap: CapCut-like editing workflows in Resolve
 
+Current release: native whole-word subtitle preset, original Fairlight pack and optional native template preview now ship. See [README](README.md) for current verification and [asset boundaries](docs/ASSET-BOUNDARIES.md) for parity limits.
+
+
 The goal is to make common short-form editing workflows fast in Resolve while leaving them editable. This is an independent project, not a CapCut plugin, an importer for arbitrary CapCut drafts, or a claim of feature parity. Build original tools for jobs editors do repeatedly; don't redistribute CapCut assets.
 
 **Available in this preview** means included and usable within its documented scope. **Prototype** means explored but not included. **Planned** means not built.

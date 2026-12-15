@@ -1,5 +1,15 @@
 # Resolve Editing Toolkit
-Editable clean or inverted word reveal for DaVinci Resolve. Choose the look in a small JSON file, then apply it to one clip on a new timeline copy. No third-party plugins, font files, footage, or network access required.
+A portable set of RoadRunners editing tools for DaVinci Resolve. Start with the native presets; use the scripts only for workflows that need them.
+
+| If you want to… | Start here |
+|---|---|
+| Drag on whole-word captions, then edit words directly in the Inspector | [RR Word Reveal](captions/README.md) |
+| Add editable camera moves, utility titles and effects | [Fusion templates](templates/README.md) or the five motion scripts below |
+| Build a local Fairlight library | [63 original WAVs](audio/README.md) |
+| See what works, or what we intentionally do not ship | [Asset boundaries](docs/ASSET-BOUNDARIES.md) · [Roadmap](ROADMAP.md) |
+
+## Scriptable clean and inverse captions
+For a hand-timed featured line, choose a look in JSON and apply it to one clip on a duplicate timeline. No third-party packages, fonts, footage, or network access required.
 
 **Requirements:** DaVinci Resolve Studio with Python scripting enabled locally and a compatible Python 3 installation. The original graph was tested in Studio 21.2 on macOS. Windows/Linux SDK discovery is included; in-app behavior on those systems hasn't been verified.
 
