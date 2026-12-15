@@ -8,8 +8,8 @@ The goal is to make common short-form editing workflows fast in Resolve while le
 | --- | --- | --- |
 | Captions | Available in preview | Word-timed reveal, clean and true inverse styles, editable Fusion nodes. One featured line per run; manual word timestamps. |
 | Titles and text | Prototype | Track-style caption experiments. Next: independently authored drag-and-drop titles and reusable Inspector controls; no project-specific phrases. |
-| Animation and keyframes | Planned | Editable pop, bounce, swipe and shake/slide with timing, energy, and motion-blur controls. |
-| Transitions and overlays | Planned | Original composite reveal, glare-out, slash, fade and flyer/card-overlay presets. Show comparisons against generic synthetic footage. |
+| Animation and keyframes | Available in preview | Editable shake-slide and angled push entrance, with duration and strength. Pop, bounce, and motion blur remain planned. |
+| Transitions and overlays | Partial | Original glare-out, laser-swipe exit and alpha fade work on fresh clips. Flyer/card presets and a drag-on installer are planned. |
 | Speed and rhythm | Planned | Speed ramp presets, manual beat markers, beat-sync helpers, explicit source-frame verification on retimed clips. |
 | Subject isolation and retouch | Planned | Workflows for masks, cutouts and behind-subject text. Feature-detect Studio-only tools; no unsupported claims about automated retouch. |
 | Reframing and layout | Planned | 9:16 and 16:9 safe areas, crop/reframe helpers, split layouts and reusable framing controls. |

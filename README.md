@@ -15,3 +15,11 @@ Editable clean or inverted word reveal for DaVinci Resolve. Choose the look in a
 **Tests:** `python3 -m unittest discover -s tests -v`. These test plan validation and timing math without contacting Resolve.
 
 See [the roadmap](ROADMAP.md) for planned tools and current status.
+
+### Motion on a fresh clip
+
+`python3 rr_motion_style.py shake-slide --track 1 --start 0 --duration 0.23 --strength 0.65 --copy-name "Motion review"`
+
+Use the caption tool's `--inspect` to get the relative start. Options: `shake-slide`, `push-in` (angled entrance), `glare-out`, `laser-out`, and `alpha-fade`. Duration is in seconds and strength is 0–1 (exclusive of 0). The alpha and laser exits reveal a lower layer if you have one. Adjust the generated nodes in Fusion. Each application leaves your original timeline intact, and won’t overwrite a Fusion comp.
+
+The core motion graphs were used in a 30 fps rebuild. All five portable styles generated and rendered start/end frames on new 24 fps synthetic clips in Resolve Studio 21.2 for macOS. This is a command-line preview, not an Edit-page preset installer. No Windows/Linux app test, retime test, or CapCut timing-parity claim yet.
