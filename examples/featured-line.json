@@ -1,0 +1,20 @@
+{
+  "timeline_id": "replace-with-current-timeline-uid",
+  "copy_name": "Episode - Featured Caption Test",
+  "track": 1,
+  "clip_start": 0,
+  "text": "SECOND SHOT TEST.",
+  "frames": [
+    12,
+    36,
+    64
+  ],
+  "look": {
+    "style": "inverse",
+    "size": 0.06,
+    "x": 0.5,
+    "y": 0.79,
+    "font": "Arial",
+    "weight": "Bold"
+  }
+}
